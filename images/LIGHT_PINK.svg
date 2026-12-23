@@ -1,0 +1,24 @@
+<svg width="207" height="207" viewBox="0 0 207 207" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="104" cy="103.5" r="101.5" fill="#D9D9D9" stroke-width="2" stroke="black"/>
+<g filter="url(#filter0_d_3531_3573)">
+<circle cx="103.5" cy="103.5" r="82.5" fill="url(#paint0_radial_3531_3573)" stroke-width="2" stroke="black"/>
+</g>
+<ellipse opacity="0.7" cx="138.929" cy="71.4574" rx="25.648" ry="21.8008" transform="rotate(37.2591 138.929 71.4574)" fill="white"/>
+<circle cx="104" cy="103" r="24" fill="black"/>
+<defs>
+<filter id="filter0_d_3531_3573" x="0" y="0" width="207" height="207" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="10"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.32549 0 0 0 0 0.607843 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3531_3573"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3531_3573" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_3531_3573" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(103.5 103.5) rotate(90) scale(83.5)">
+<stop stop-color="#FF539B"/>
+<stop offset="1" stop-color="#C53C8E"/>
+</radialGradient>
+</defs>
+</svg>

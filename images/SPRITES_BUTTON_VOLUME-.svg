@@ -1,0 +1,29 @@
+<svg width="301" height="149" viewBox="0 0 301 149" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3326_10899)">
+<rect width="99.1211" height="87.7016" transform="translate(30.6475 30.6484)" fill="black" fill-opacity="0.01"/>
+<rect x="-68.4697" y="30.6484" width="198.242" height="87.7016" rx="1.82712" fill="url(#paint0_radial_3326_10899)"/>
+<rect x="56.2295" y="67.0527" width="53.0507" height="13.03" fill="#373737"/>
+</g>
+<g clip-path="url(#clip1_3326_10899)">
+<rect width="99.1211" height="87.7016" transform="translate(170.63 30.6484)" fill="black" fill-opacity="0.01"/>
+<rect x="71.5107" y="30.6484" width="198.242" height="87.7016" rx="1.82712" fill="url(#paint1_radial_3326_10899)"/>
+<rect x="170.631" y="30.6484" width="99.1211" height="87.7016" fill="black" fill-opacity="0.2"/>
+<rect x="197.757" y="70.374" width="53.0507" height="13.03" fill="#373737"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_3326_10899" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(30.6514 74.4993) rotate(90) scale(43.8508 99.1211)">
+<stop stop-color="#D7D7D7"/>
+<stop offset="1" stop-color="#A1A1A1"/>
+</radialGradient>
+<radialGradient id="paint1_radial_3326_10899" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170.632 74.4993) rotate(90) scale(43.8508 99.1211)">
+<stop stop-color="#D7D7D7"/>
+<stop offset="1" stop-color="#A1A1A1"/>
+</radialGradient>
+<clipPath id="clip0_3326_10899">
+<rect width="99.1211" height="87.7016" fill="white" transform="translate(30.6475 30.6484)"/>
+</clipPath>
+<clipPath id="clip1_3326_10899">
+<rect width="99.1211" height="87.7016" fill="white" transform="translate(170.63 30.6484)"/>
+</clipPath>
+</defs>
+</svg>

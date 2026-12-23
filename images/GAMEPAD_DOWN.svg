@@ -1,0 +1,25 @@
+<svg width="115" height="63" viewBox="0 0 115 63" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="43.0693" height="44.0594" transform="translate(9 9)" fill="black" fill-opacity="0.01"/>
+<rect x="9.49505" y="9.49519" width="42.0792" height="43.0693" rx="14.3564" fill="url(#paint0_radial_3346_12185)" stroke-width="0.990099" stroke="black"/>
+<mask id="stroke0_3346_12185" fill="white">
+<path d="M30.5351 43.1602L41.6737 24.3483H19.3965L30.5351 43.1602Z"/>
+</mask>
+<path d="M30.5351 43.1602L41.6737 24.3483H19.3965L30.5351 43.1602Z" stroke-width="8.91089" stroke="white" mask="url(#stroke0_3346_12185)"/>
+<rect width="43.0693" height="44.0594" transform="translate(62.0693 9)" fill="black" fill-opacity="0.01"/>
+<rect x="64.8791" y="13.3634" width="37.4505" height="38.3317" rx="12.7772" fill="url(#paint1_radial_3346_12185)" stroke-width="0.881188" stroke="black"/>
+<mask id="stroke1_3346_12185" fill="white">
+<path d="M83.6048 43.3252L93.5181 26.5826H73.6914L83.6048 43.3252Z"/>
+</mask>
+<path d="M83.6048 43.3252L93.5181 26.5826H73.6914L83.6048 43.3252Z" stroke-width="7.9307" stroke="white" mask="url(#stroke1_3346_12185)"/>
+<rect x="64.7607" y="13.2539" width="37.6857" height="38.552" rx="9.47525" fill="black" fill-opacity="0.22"/>
+<defs>
+<radialGradient id="paint0_radial_3346_12185" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(30.5347 31.0299) rotate(90) scale(25.4951 24.9221)">
+<stop stop-color="#191919"/>
+<stop offset="1" stop-color="#333333"/>
+</radialGradient>
+<radialGradient id="paint1_radial_3346_12185" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(83.6043 32.5293) rotate(90) scale(22.6906 22.1807)">
+<stop stop-color="#191919"/>
+<stop offset="1" stop-color="#333333"/>
+</radialGradient>
+</defs>
+</svg>

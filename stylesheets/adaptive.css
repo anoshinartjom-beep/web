@@ -1,0 +1,427 @@
+@media (max-width: 1272px) {
+  .first_block {
+    aspect-ratio: 1292 / 1119;
+  }
+  .tv_metalic_base {
+    width: 100%;
+  }
+  .tv_walls {
+    left: 7.89%;
+    width: 84.35%;
+  }
+  .tv_screen {
+    left: 10.14%;
+    width: 79.86%;
+  }
+  .sidebar_base,
+  .side_bar,
+  .led_matrix,
+  .hole_button1,
+  .hole_button2,
+  .sprite_button {
+    display: none;
+  }
+
+  .instrument_panels {
+    height: 89.2vw;
+    aspect-ratio: auto;
+  }
+  .levers_panel {
+    top: 0;
+    left: 0;
+    width: 50%;
+  }
+  .off_switcher_panel {
+    top: 0;
+    left: 50%;
+    width: 50%;
+  }
+  .instrument_panels::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    top: 28.2vw;
+    left: 50%;
+    width: 50%;
+    height: 2.42vw;
+    border: 1px solid #000;
+    background: linear-gradient(180deg, #dedede 0%, #d2d2d2 100%);
+  }
+  .lever_sprite {
+    top: 7.14%;
+    width: 4.88%;
+    height: 15.25%;
+  }
+  .lever_black {
+    left: 4.85%;
+  }
+  .lever_pink {
+    left: 16.67%;
+  }
+  .lever_blue {
+    left: 28.55%;
+  }
+  .lever_yellow {
+    left: 40.4%;
+  }
+  .switch_control {
+    top: 4.8%;
+    left: 53.1%;
+    width: 43.7%;
+    height: 16.2%;
+  }
+  .coordinate_panel {
+    top: 30.62vw;
+    left: 0;
+    width: 50%;
+  }
+  .speaker_control {
+    top: 30.62vw;
+    left: 50%;
+    width: 50%;
+  }
+  .coordinate_square {
+    width: 2.25%;
+    height: 2.52%;
+  }
+  .coordinate_square_yellow {
+    top: 89.53%;
+    left: 24%;
+  }
+  .coordinate_square_pink {
+    top: 65.73%;
+    left: 5.4%;
+  }
+  .coordinate_square_blue {
+    top: 48.78%;
+    left: 39.5%;
+  }
+
+  .space_for_flashes_block {
+    aspect-ratio: 1728 / 468;
+  }
+  .flash_column_1,
+  .flash_column_2,
+  .flash_column_3,
+  .flash_column_4,
+  .flash_column_5,
+  .flash_column_6 {
+    width: 16.6667%;
+  }
+  .flash_column_1 {
+    left: 0;
+  }
+  .flash_column_2 {
+    left: 16.6667%;
+  }
+  .flash_column_3 {
+    left: 33.3333%;
+  }
+  .flash_column_4 {
+    left: 50%;
+  }
+  .flash_column_5 {
+    left: 66.6667%;
+  }
+  .flash_column_6 {
+    left: 83.3333%;
+  }
+  .flash_column_7,
+  .flash_column_8,
+  .flash_column_9 {
+    display: none;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1272px) {
+  .coordinate_square {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .poster {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+  }
+  .poster > section {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .sidebar_base,
+  .side_bar,
+  .led_matrix,
+  .hole_button1,
+  .hole_button2,
+  .sprite_button {
+    display: none;
+  }
+  .indicator_block {
+    aspect-ratio: 468 / 158;
+  }
+  .indicator_base,
+  .indicator_bar {
+    display: none;
+  }
+  .panel_image.phone_third_block {
+    display: block;
+    width: 100%;
+  }
+  .indicator_arrow {
+    display: block;
+    top: calc(31% + 2px);
+    left: 58%;
+    width: 2.6%;
+    height: 45%;
+    animation-name: indicator-sweep-phone;
+  }
+  .first_block {
+    aspect-ratio: 468 / 1014;
+  }
+  .tv_metalic_base {
+    display: none;
+  }
+  .phone_adaptive_base {
+    display: block;
+    width: 100%;
+  }
+  .tv_walls {
+    display: none;
+  }
+  .tv_screen {
+    top: 11.93%;
+    left: 10.22%;
+    width: 79.39%;
+    height: 76.61%;
+  }
+  .tv_screen_tickers {
+    font-size: 4vw;
+  }
+  .tv_logo_static {
+    top: 34.3823%;
+    left: 25%;
+    width: 50%;
+  }
+
+  .instrument_panels {
+    height: 355vw;
+  }
+  .levers_panel {
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+  .lever_sprite {
+    top: 3.7%;
+    width: 9.69%;
+    height: 7.94%;
+  }
+  .lever_black {
+    left: 9.76%;
+  }
+  .lever_pink {
+    left: 33.46%;
+  }
+  .lever_blue {
+    left: 57.1%;
+  }
+  .lever_yellow {
+    left: 80.87%;
+  }
+  .off_switcher_panel {
+    top: 61.5vw;
+    left: 0;
+    width: 100%;
+    height: auto;
+    object-fit: initial;
+  }
+  .instrument_panels::before {
+    display: none;
+  }
+  .switch_control {
+    top: 19.8%;
+    left: 6.2%;
+    width: 87.4%;
+    height: 8.45%;
+  }
+  .coordinate_panel {
+    top: 119vw;
+    left: 0;
+    width: 100%;
+  }
+  .coordinate_square {
+    display: none;
+  }
+  .coordinate_square_yellow {
+    top: 61.2%;
+    left: 47.9%;
+  }
+  .coordinate_square_pink {
+    top: 49.35%;
+    left: 10.9%;
+  }
+  .coordinate_square_blue {
+    top: 40.8%;
+    left: 78.9%;
+  }
+  .speaker_control {
+    top: 237vw;
+    left: 0;
+    width: 100%;
+  }
+
+  .space_for_flashes_block {
+    height: 70vw;
+    aspect-ratio: auto;
+  }
+  .flash_column_1,
+  .flash_column_2,
+  .flash_column_3 {
+    width: 33.3333%;
+  }
+  .flash_column_1 {
+    left: 0;
+  }
+  .flash_column_2 {
+    left: 33.3333%;
+  }
+  .flash_column_3 {
+    left: 66.6667%;
+  }
+  .flash_column_4,
+  .flash_column_5,
+  .flash_column_6 {
+    display: none;
+  }
+
+  .maze_gamepad_block {
+    aspect-ratio: 468 / 417;
+    height: auto;
+  }
+  .maze_gamepad_block > .poster_block_image {
+    height: auto;
+  }
+  .maze_gamepad_block > .poster_block_image:first-child {
+    display: none;
+  }
+  .maze_gamepad_block > .phone_maze_base {
+    display: block;
+    height: auto;
+  }
+  .maze_eye_window {
+    top: 9.6%;
+    left: 0;
+    width: 100%;
+    height: 81%;
+  }
+  .maze_eye {
+    width: 7.2%;
+    animation-name: maze-eye-path-phone;
+  }
+  .gamepad_status,
+  .gamepad_footer {
+    font-size: 3.2vw;
+    left: 0;
+    width: 100%;
+    padding: 0 2.5%;
+    align-items: center;
+    line-height: 1;
+  }
+  .gamepad_sprite {
+    display: none;
+  }
+  .gamepad_status {
+    top: 3.3%;
+  }
+  .gamepad_footer {
+    top: 91.6%;
+  }
+
+  .display_row {
+    height: 125vw;
+    aspect-ratio: auto;
+  }
+  .oscilloscope_image {
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+  .oscilloscope_screen {
+    top: 2.28vw;
+    left: 6.58%;
+    width: 91.23%;
+    height: 35.4vw;
+  }
+  .clock_assembly {
+    top: 43vw;
+    left: 0;
+    width: 100%;
+  }
+
+  .basement_block {
+    height: 200vw;
+    aspect-ratio: auto;
+    background: linear-gradient(180deg, #121212 0 73%, #858585 73% 100%);
+  }
+  .curators_background {
+    height: 146vw;
+    background-size: cover;
+  }
+  .basement_backblock {
+    display: none;
+  }
+  .basement_block > .phone_basement_backblock {
+    display: block;
+    top: 146vw;
+    left: 0;
+    width: 100%;
+    height: auto;
+  }
+  .basement_block > .phone_basement_frontblock {
+    display: block;
+    z-index: 2;
+    top: 166vw;
+    left: 0;
+    width: 100%;
+    height: auto;
+  }
+  .basement_disc {
+    top: 62.6%;
+    left: 13.5%;
+    width: 73%;
+  }
+  .basement_frontblock {
+    display: none;
+  }
+  .basement_static_light {
+    display: none;
+  }
+  .basement_static_stars {
+    display: none;
+  }
+  .ticker_block {
+    aspect-ratio: 468 / 169;
+    height: auto;
+  }
+  .ticker_block > .poster_block_image:first-child {
+    display: none;
+  }
+  .ticker_block > .phone_marquee_base {
+    display: block;
+    height: auto;
+  }
+  .footer_ticker_window {
+    top: 15.94%;
+    left: 6.66%;
+    width: 86.6%;
+    height: 71.6%;
+  }
+  .footer_ticker_track {
+    top: 50%;
+    translate: 0 -50%;
+    font-size: clamp(22px, 6.8vw, 42px);
+  }
+}
